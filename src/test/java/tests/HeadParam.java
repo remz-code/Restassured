@@ -4,8 +4,9 @@ import static org.hamcrest.Matchers.*;
 
 import org.testng.annotations.Test;
 
-public class HeadParam 
+public class HeadParam
 {
+
 	@Test
 	public void headParam()
 	{
